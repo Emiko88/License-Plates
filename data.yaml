@@ -1,0 +1,6 @@
+train: ../train2/images
+val: ../valid2/images
+
+nc: 1
+names:
+  0: license_plate

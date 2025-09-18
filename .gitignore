@@ -1,0 +1,28 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Служебные файлы PyCharm
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Логи и базы данных
+*.log
+*.sqlite3
+
+# Файлы с чувствительными данными (пароли, ключи)
+.env
+secrets.py
+
+# Дистрибутивы и установочные пакеты
+dist/
+build/
+*.egg-info/
